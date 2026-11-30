@@ -182,3 +182,80 @@ textarea:focus-visible,
    inside their own box instead of stretching the page. */
 .main { min-width: 0; }
 .fw-tbl { max-width: 100%; }
+
+/* ------------------------------------------------------------------
+ * Sidebar nav icons: "spotlight" tiles.
+ * Every nav icon sits in a small tile lit from above; the current page's
+ * tile gets a warm gold spotlight. Selectors are scoped to the four
+ * sidebar variants used across pages (.si, .sb-item, .sbi, .sb-i) so the
+ * per-page `.si-ic { width:20px; font-size:15px }` rules are overridden.
+ * ------------------------------------------------------------------ */
+.si .nav-ic, .sb-item .nav-ic, .sbi .nav-ic, .sb-i .nav-ic {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: #11122a;
+  border: 1px solid rgba(255, 255, 255, .06);
+  color: #8d93ad;
+  overflow: hidden;
+  font-size: 0;
+  line-height: 0;
+  transition: color .25s ease, border-color .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+.nav-ic svg { position: relative; z-index: 2; width: 18px; height: 18px; transition: filter .25s ease; }
+
+/* Light cone shining down onto the icon */
+.si .nav-ic::before, .sb-item .nav-ic::before, .sbi .nav-ic::before, .sb-i .nav-ic::before {
+  content: "";
+  position: absolute;
+  inset: -45% -25% auto;
+  height: 125%;
+  background: radial-gradient(ellipse 55% 70% at 50% 0%, rgba(255, 255, 255, .2), transparent 70%);
+  opacity: .55;
+  pointer-events: none;
+  transition: opacity .25s ease;
+}
+/* Pool of light under the icon */
+.si .nav-ic::after, .sb-item .nav-ic::after, .sbi .nav-ic::after, .sb-i .nav-ic::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 3px;
+  width: 20px;
+  height: 5px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .09);
+  filter: blur(3px);
+  pointer-events: none;
+  transition: background-color .25s ease;
+}
+
+.si:hover .nav-ic, .sb-item:hover .nav-ic, .sbi:hover .nav-ic, .sb-i:hover .nav-ic { color: #d8dcec; }
+.si:hover .nav-ic::before, .sb-item:hover .nav-ic::before,
+.sbi:hover .nav-ic::before, .sb-i:hover .nav-ic::before { opacity: .9; }
+
+/* Current page: gold spotlight */
+.si.act .nav-ic, .sb-item.active .nav-ic, .sbi.act .nav-ic, .sb-i.act .nav-ic {
+  color: var(--ah-gold, #FFD54A);
+  background: #1a1708;
+  border-color: rgba(255, 213, 74, .45);
+  box-shadow: 0 0 18px -4px rgba(255, 213, 74, .55);
+}
+.si.act .nav-ic::before, .sb-item.active .nav-ic::before,
+.sbi.act .nav-ic::before, .sb-i.act .nav-ic::before {
+  opacity: 1;
+  background: radial-gradient(ellipse 55% 75% at 50% 0%, rgba(255, 214, 102, .6), transparent 72%);
+}
+.si.act .nav-ic::after, .sb-item.active .nav-ic::after,
+.sbi.act .nav-ic::after, .sb-i.act .nav-ic::after { background: rgba(255, 213, 74, .5); }
+.si.act .nav-ic svg, .sb-item.active .nav-ic svg,
+.sbi.act .nav-ic svg, .sb-i.act .nav-ic svg { filter: drop-shadow(0 0 5px rgba(255, 210, 77, .55)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-ic, .nav-ic::before, .nav-ic::after, .nav-ic svg { transition: none !important; }
+}
