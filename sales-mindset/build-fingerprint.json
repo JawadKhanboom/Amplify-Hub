@@ -4,17 +4,17 @@
   "normalization": "utf8; CRLF/CR -> LF",
   "note": "Fingerprint of Sales Mindset build INPUTS (not the non-deterministic Vite output). Regenerate with `npm run build`.",
   "files": {
-    "sales-mindset-1.html": "27eb994ee9604c3957440696ea211ebe626686ea923c29184c6fdeb43bd76494",
-    "sales-mindset-2.html": "4711195e2429832cf672db2edfd7858a8c3f21711be9098e3cce0d515550d390",
-    "sales-mindset-3.html": "2d918ce25cac5e673da21fe75f5f535ea8dec503e22b7748deab1759059dc3ba",
-    "sales-mindset-4.html": "d5dd42197ed7a6e420190dcdeb885b49873f086ee6e3e231bcf2bbe88e66b681",
-    "sales-mindset-5.html": "f454d1a204695e3e3458e89380f8cef850587603f7957746f28aad17cc4e1a3f",
-    "sales-mindset-6.html": "73716db3a6bc030f86baa50bcbcda0178fe432e490aa1d177fe6306181044603",
-    "sales-mindset-7.html": "abcd3f983d1af4532284ea0512bfe77b0cc2fa7c1d89d42df42779f88ee63a49",
-    "sales-mindset-8.html": "e376b3d8d7f98578c4bcfd56a3ce71524202b2e6d7caf26f3aeb6d25184ad115",
+    "sales-mindset-1.html": "179e16f20985ace8daaac57da0aa92eb6aeab83829c21bf93b6269ea6ba63af5",
+    "sales-mindset-2.html": "bdebc63ce4fa48b0efe50114560fa58d7d62ae02365b4017d019c0852e771d61",
+    "sales-mindset-3.html": "c96a419da95c409aa764bc37b43a440f7e6d82c252d417350d071dbaaaa1c432",
+    "sales-mindset-4.html": "7c3267b8fc6d52f5efca095f4893890265c9520be29b2ecadc051e2f0cbea505",
+    "sales-mindset-5.html": "12f8989ad812304db2b2ff60c787bb878cdd34ca39183d87ffff10fd8b1b7c00",
+    "sales-mindset-6.html": "dfa06004167826e22475da68a80e832be62cadec339cb17abbc3e06cf48dbbe5",
+    "sales-mindset-7.html": "f035df476c15d0ece80d6ca015d992dad30f803d976b364568ed2b0f92a66e55",
+    "sales-mindset-8.html": "71e2397ef8f35533abfe906ee27f64a855cc4916796f6c82d9f5c46de21919c2",
     "sales-mindset-app/index.html": "556a57d3d6cea72f73a7dc29de3bae40e64903e5d26a5b1999739604e8a232d0",
     "sales-mindset-app/package-lock.json": "240ef33ef7a438b6391fcb78d024553d4ddd771b69dbc7b5eb84674e72d47a9b",
-    "sales-mindset-app/package.json": "f36ca95e6b3db4956667a31c8a1c80097a598168db1312af59269979268684a6",
+    "sales-mindset-app/package.json": "759d7c8f07c9e816f9be7a0d2878d1315540dea9292eace06c0a9e7cfc5ecc83",
     "sales-mindset-app/scripts/build-fingerprint.mjs": "d124ad2b1110290466a0bb5af01fa379da2f120d49f9730825a97d4a4ac72203",
     "sales-mindset-app/src/App.tsx": "39da63a8096d03a1795565581155e08c6c580cedb92b41bcb5e87fdffeed3de4",
     "sales-mindset-app/src/lessons.ts": "b655ae4c47beaa43053230ff2e580721cdeffe0172165f5688b0589a61c436f3",
@@ -26,5 +26,5 @@
     "sales-mindset-app/tsconfig.json": "cc32a3c2be133425d30e112e3dc863c9dbe1ecbbdd81123abf6d6a0300a8ae5c",
     "sales-mindset-app/vite.config.ts": "a91e9873d866967fe73ed55b9695da471d81737f2e29d05fe4ff5ca1b9a64a1f"
   },
-  "digest": "db2fdae30b9837d14568bbf8fd35b68a9a9e7dfda7d414fa10d1d4114d0ee380"
+  "digest": "85f11ee0d3495ab2e823a0a9b9eed79d560c7de943f111facc35418490169092"
 }
